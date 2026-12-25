@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ClassFlow</string>
+    <string name="widget_today_label">ClassFlow</string>
+    <string name="widget_today_desc">4×2 深色卡片：显示今天的课程，无课时显示「今日无课程」</string>
+    <string name="widget_today_small_label">ClassFlow</string>
+    <string name="widget_today_small_desc">2×2 深色卡片：紧凑显示今天的课程或「今日无课程」</string>
+    <string name="widget_today_large_label">ClassFlow</string>
+    <string name="widget_today_large_desc">4×4 深色卡片：完整显示今天的课程安排</string>
+    <string name="widget_week_label">ClassFlow·本周课程</string>
+    <string name="widget_week_desc">半透明周课表卡片：按星期与节次展示本周课程</string>
+</resources>

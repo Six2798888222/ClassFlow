@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="78dp"
+    android:viewportWidth="96"
+    android:viewportHeight="78">
+    <!-- 隐约的网格线 -->
+    <path
+        android:pathData="M0,18 H96 M0,44 H96 M0,68 H96 M24,0 V78 M52,0 V78 M82,0 V78"
+        android:strokeColor="#1FFFFFFF"
+        android:strokeWidth="0.8" />
+    <!-- 网格交点的小圆点 -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M24,18 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M52,18 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#66C98AA8"
+        android:pathData="M24,44 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M82,18 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+    <path
+        android:fillColor="#66C98AA8"
+        android:pathData="M52,44 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+</vector>
