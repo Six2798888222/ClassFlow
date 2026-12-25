@@ -1,0 +1,18 @@
+# 统一文本换行，避免 Windows / macOS / Linux 协作时整文件 diff
+* text=auto eol=lf
+
+# Windows 脚本保留 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制文件不做换行转换
+*.jar binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.ttf binary
+*.apk binary
+*.aab binary
+
+# 前端构建产物标记为生成文件，折叠 GitHub diff
+app/src/main/assets/www/** linguist-generated=true
